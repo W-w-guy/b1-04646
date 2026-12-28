@@ -1,0 +1,8 @@
+[CAUGHT ] M01 甲车末速公式少乘系数 -> V11 必红 | reference/app.js | 6 条 FAIL: [FAIL] [AC2] V09 375px 无横向滚动 | scrollWidth=454 <= 375
+[CAUGHT ] M02 碰后动量直接写 0 -> V22/V11 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V22 F07 动量守恒（碰前=碰后） | rows=[('P1', 0.0, 0.0, 0, 0.0), ('P2', 20000.0, 0.0, 20000, 20000.0), ('P3', 800.0, 0
+[CAUGHT ] M03 碰后动能直接等于碰前 -> V14/V23 必红 | reference/app.js | 2 条 FAIL: [FAIL] [AC2] V11 F03 预设表 6 行四处结果与按公式独立计算一致 | rows=6 bad=5 [('P2', 5.0, 5.0, 15.0, 15.0, 0.0, 75000.0), ('P3', -4.286, -4
+[CAUGHT ] M04 碰撞不计数 -> V17 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V17 F06 播放 1.6 秒内发生至少 1 次碰撞/弹跳（hitCount ≥ 1） | hitCount=0
+[CAUGHT ] M05 恢复系数越界不夹回 -> V20 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V20 F09 恢复系数填 1.5 被夹到 1 并回写输入框 | in_e=1.5
+[CAUGHT ] M06 质量为 0 不再报错 -> V21 必红 | reference/app.js | 2 条 FAIL: [FAIL] [AC2] V21 F10 质量填 0 时报错且结果区显示「—」而非 NaN | err= o1=-30.000
+MUTATION 抓到 6/6（每条 [CAUGHT] = 故意改坏后 verify 正确地变红；看的是 MISSED 与 INVALID 是否为 0）
+CAUGHT 6 / MISSED 0 / INVALID 0
